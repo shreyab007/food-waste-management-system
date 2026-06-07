@@ -1,0 +1,16 @@
+# Compiled files
+*.class
+
+# IDE files
+.vscode/
+.idea/
+
+# Build folders
+bin/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
